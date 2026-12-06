@@ -19,7 +19,7 @@
     "@babel/preset-typescript": "^7.15.0",
     "@types/react": "^17.0.28",
     "@types/react-dom": "^17.0.9",
-    "@typescript-eslint/eslint-plugin": "^4.29.2",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "autoprefixer": "^10.3.7",
     "babel-loader": "^8.2.2",
     "browserslist": "^4.29.6",
